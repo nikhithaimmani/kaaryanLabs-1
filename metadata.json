@@ -1,0 +1,6 @@
+{
+  "name": "University ERP Transport Management",
+  "description": "Enterprise university transport management dashboard for fleet, routes, drivers, student and faculty allocations, attendance, GPS telemetry, fuel, maintenance, fees, incidents, and Gemini AI operations insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
